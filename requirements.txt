@@ -1,0 +1,9 @@
+appdirs==1.4.4
+lxml==6.0.2
+packaging==25.0
+PyQt6==6.10.2
+PyQt6-Qt6==6.10.1
+PyQt6_sip==13.10.3
+pyshark==0.6
+scapy==2.7.0
+termcolor==3.3.0
